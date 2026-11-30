@@ -379,14 +379,53 @@
 <script id="datos" type="application/json">
 [
  {
+  "empresa": "Salud",
+  "banco": "BBVA Bancomer",
+  "cuenta": "····4477",
+  "moneda": "MXN",
+  "saldo": 592969.66,
+  "fecha": "2026-11-23",
+  "origen": "tercera captura del 23-nov (14:11) enviada por RM a Bancos Pochi: saldo despues del SPEI de 49,950.00 a PAREMORA; sustituye la de las 14:09",
+  "previo": 642919.66,
+  "fecha_previo": "2026-11-23",
+  "historico": [
+   {
+    "fecha": "2026-11-17",
+    "saldo": 1423.64
+   },
+   {
+    "fecha": "2026-11-18",
+    "saldo": 248696.01
+   },
+   {
+    "fecha": "2026-11-20",
+    "saldo": 143796.01
+   },
+   {
+    "fecha": "2026-11-23",
+    "saldo": 143796.01
+   },
+   {
+    "fecha": "2026-11-23",
+    "saldo": 642919.66
+   },
+   {
+    "fecha": "2026-11-23",
+    "saldo": 592969.66
+   }
+  ],
+  "grupo": "Select",
+  "titulo": "Salud"
+ },
+ {
   "empresa": "Inmobiliaria Limman Hur",
   "banco": "Bankaool",
   "cuenta": "····0594",
   "moneda": "MXN",
-  "saldo": 6515334.52,
-  "fecha": "2026-11-24",
-  "origen": "captura que Luis Ro publico en Bancos Pochi el 24-nov 18:44, despues de los cinco SPEI a Servicios Financieros Audit; sustituye el saldo de 8,515,363.52 de las 17:24. Cuadra exacto: 8,515,363.52 menos 2,000,000.00 de los cinco traspasos menos 29.00 de comisiones e IVA (5.80 por cada uno)",
-  "previo": 8515363.52,
+  "saldo": 481244.53,
+  "fecha": "2026-11-30",
+  "origen": "captura Bankaool enviada por RM a Bancos Pochi 30-nov 10:21 ('Saldo Inicial Limman'); cuenta 0594; = cierre 27-nov 181,244.53 + 2 creditos por transferencia 27-nov 19:27 (200,000, cta 02300024152) y 19:36 (100,000, cta 00228979)",
+  "previo": 6515334.52,
   "fecha_previo": "2026-11-24",
   "historico": [
    {
@@ -436,49 +475,14 @@
    {
     "fecha": "2026-11-24",
     "saldo": 6515334.52
+   },
+   {
+    "fecha": "2026-11-30",
+    "saldo": 481244.53
    }
   ],
   "grupo": "Select",
   "titulo": "Inmobiliaria Limman Hur"
- },
- {
-  "empresa": "Salud",
-  "banco": "BBVA Bancomer",
-  "cuenta": "····4477",
-  "moneda": "MXN",
-  "saldo": 592969.66,
-  "fecha": "2026-11-23",
-  "origen": "tercera captura del 23-nov (14:11) enviada por RM a Bancos Pochi: saldo despues del SPEI de 49,950.00 a PAREMORA; sustituye la de las 14:09",
-  "previo": 642919.66,
-  "fecha_previo": "2026-11-23",
-  "historico": [
-   {
-    "fecha": "2026-11-17",
-    "saldo": 1423.64
-   },
-   {
-    "fecha": "2026-11-18",
-    "saldo": 248696.01
-   },
-   {
-    "fecha": "2026-11-20",
-    "saldo": 143796.01
-   },
-   {
-    "fecha": "2026-11-23",
-    "saldo": 143796.01
-   },
-   {
-    "fecha": "2026-11-23",
-    "saldo": 642919.66
-   },
-   {
-    "fecha": "2026-11-23",
-    "saldo": 592969.66
-   }
-  ],
-  "grupo": "Select",
-  "titulo": "Salud"
  },
  {
   "empresa": "Securitas",
@@ -941,7 +945,14 @@ const EMPRESAS = [
    "Inmobiliaria Limman Hur",
    "Inmobiliaria Limmon Hur"
   ],
-  "capturado": []
+  "capturado": [
+   {
+    "empresa": "Inmobiliaria Limman Hur",
+    "saldo": 481244.53,
+    "moneda": "MXN",
+    "cuenta": "····0594"
+   }
+  ]
  },
  {
   "id": "securitas",
