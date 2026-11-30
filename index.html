@@ -562,6 +562,41 @@
   "titulo": "Solestra"
  },
  {
+  "empresa": "Mac Computer",
+  "banco": "BBVA Bancomer",
+  "cuenta": "····0785",
+  "moneda": "MXN",
+  "saldo": 60177.85,
+  "fecha": "2026-11-30",
+  "origen": "captura BBVA enviada por RM a Bancos Pochi 30-nov 10:03 ('Saldo Mac 30 nov 26'); Mac Computerfixers SA de CV cuenta 5766; sube por 2 SPEI recibidos el 27-nov desde Fondeadora (10,372.73 y 48,000.00)",
+  "previo": 1805.12,
+  "fecha_previo": "2026-11-23",
+  "historico": [
+   {
+    "fecha": "2026-11-17",
+    "saldo": 1805.12
+   },
+   {
+    "fecha": "2026-11-18",
+    "saldo": 1805.12
+   },
+   {
+    "fecha": "2026-11-20",
+    "saldo": 1805.12
+   },
+   {
+    "fecha": "2026-11-23",
+    "saldo": 1805.12
+   },
+   {
+    "fecha": "2026-11-30",
+    "saldo": 60177.85
+   }
+  ],
+  "grupo": "Select",
+  "titulo": "Mac Computer"
+ },
+ {
   "empresa": "Campta",
   "banco": "BBVA Bancomer",
   "cuenta": "····3295",
@@ -673,37 +708,6 @@
   ],
   "grupo": "Select",
   "titulo": "Altix · BBVA Bancomer"
- },
- {
-  "empresa": "Mac Computer",
-  "banco": "BBVA Bancomer",
-  "cuenta": "····0785",
-  "moneda": "MXN",
-  "saldo": 1805.12,
-  "fecha": "2026-11-23",
-  "origen": "captura BBVA enviada por RM a Bancos Pochi 23-nov; Mac Computerfixers SA de CV, cuenta corriente terminacion 5766; sin cambio desde el 17-nov. Ademas BBVA USD con 1.00 USD",
-  "previo": 1805.12,
-  "fecha_previo": "2026-11-20",
-  "historico": [
-   {
-    "fecha": "2026-11-17",
-    "saldo": 1805.12
-   },
-   {
-    "fecha": "2026-11-18",
-    "saldo": 1805.12
-   },
-   {
-    "fecha": "2026-11-20",
-    "saldo": 1805.12
-   },
-   {
-    "fecha": "2026-11-23",
-    "saldo": 1805.12
-   }
-  ],
-  "grupo": "Select",
-  "titulo": "Mac Computer"
  },
  {
   "empresa": "Gaen",
@@ -851,14 +855,7 @@ const EMPRESAS = [
   "empresas": [
    "Campta"
   ],
-  "capturado": [
-   {
-    "empresa": "Campta",
-    "saldo": 18174.99,
-    "moneda": "MXN",
-    "cuenta": "····3295"
-   }
-  ]
+  "capturado": []
  },
  {
   "id": "salud",
@@ -876,7 +873,14 @@ const EMPRESAS = [
   "empresas": [
    "Mac Computer"
   ],
-  "capturado": []
+  "capturado": [
+   {
+    "empresa": "Mac Computer",
+    "saldo": 60177.85,
+    "moneda": "MXN",
+    "cuenta": "····0785"
+   }
+  ]
  },
  {
   "id": "altix",
@@ -903,14 +907,7 @@ const EMPRESAS = [
   "empresas": [
    "Cofed"
   ],
-  "capturado": [
-   {
-    "empresa": "Cofed",
-    "saldo": 308900.27,
-    "moneda": "MXN",
-    "cuenta": "Sin número de cuenta"
-   }
-  ]
+  "capturado": []
  },
  {
   "id": "solestra",
@@ -919,14 +916,7 @@ const EMPRESAS = [
   "empresas": [
    "Solestra"
   ],
-  "capturado": [
-   {
-    "empresa": "Solestra",
-    "saldo": 68117.75,
-    "moneda": "MXN",
-    "cuenta": "····4634"
-   }
-  ]
+  "capturado": []
  },
  {
   "id": "limmon",
@@ -945,20 +935,7 @@ const EMPRESAS = [
   "empresas": [
    "Securitas"
   ],
-  "capturado": [
-   {
-    "empresa": "Securitas",
-    "saldo": 323912.83,
-    "moneda": "MXN",
-    "cuenta": "Entra por correo"
-   },
-   {
-    "empresa": "Securitas",
-    "saldo": 12730.79,
-    "moneda": "MXN",
-    "cuenta": "····9990"
-   }
-  ]
+  "capturado": []
  },
  {
   "id": "gaen",
@@ -996,8 +973,8 @@ const EMPRESAS = [
 const pesos = n => n.toLocaleString("es-MX", {minimumFractionDigits:2, maximumFractionDigits:2});
 const fecha = f => { const [a,m,d] = f.split("-"); return d + "/" + m + "/" + a; };
 
-const HOY_ISO = "2026-11-25";
-const HOY_LETRA = "25 de noviembre de 2026";
+const HOY_ISO = "2026-11-30";
+const HOY_LETRA = "30 de noviembre de 2026";
 
 /* Días completos entre una fecha y hoy, sin husos de por medio. */
 function diasDesde(iso){
